@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="7" passed="6" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-10-31T17:25:30 IST" name="Suite" finished-at="2025-10-31T17:26:45 IST" duration-ms="74588">
+    <groups>
+    </groups>
+    <test started-at="2025-10-31T17:25:30 IST" name="Test1" finished-at="2025-10-31T17:25:38 IST" duration-ms="8160">
+      <class name="orangeHRM.tests.VerifyErrorMessage">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:orangeHRM.tests.VerifyErrorMessage@41f69e84]" started-at="2025-10-31T17:25:30 IST" name="launchApplication" finished-at="2025-10-31T17:25:36 IST" duration-ms="6163" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="invalidLogin()[pri:0, instance:orangeHRM.tests.VerifyErrorMessage@41f69e84]" started-at="2025-10-31T17:25:36 IST" name="invalidLogin" finished-at="2025-10-31T17:25:38 IST" duration-ms="1879" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- invalidLogin -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:orangeHRM.tests.VerifyErrorMessage@41f69e84]" started-at="2025-10-31T17:25:38 IST" name="tearDown" finished-at="2025-10-31T17:25:38 IST" duration-ms="60" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- orangeHRM.tests.VerifyErrorMessage -->
+    </test> <!-- Test1 -->
+    <test started-at="2025-10-31T17:25:30 IST" name="Test2" finished-at="2025-10-31T17:26:06 IST" duration-ms="36268">
+      <class name="orangeHRM.tests.VerifyActiTime">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:orangeHRM.tests.VerifyActiTime@13bc8645]" started-at="2025-10-31T17:25:30 IST" name="launchApplication" finished-at="2025-10-31T17:25:38 IST" duration-ms="7405" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="verifyBuildNumber()[pri:0, instance:orangeHRM.tests.VerifyActiTime@13bc8645]" started-at="2025-10-31T17:25:38 IST" name="verifyBuildNumber" finished-at="2025-10-31T17:25:49 IST" duration-ms="11017" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBuildNumber -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:orangeHRM.tests.VerifyActiTime@13bc8645]" started-at="2025-10-31T17:25:49 IST" name="tearDown" finished-at="2025-10-31T17:25:49 IST" duration-ms="611" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:orangeHRM.tests.VerifyActiTime@13bc8645]" started-at="2025-10-31T17:25:49 IST" name="launchApplication" finished-at="2025-10-31T17:25:54 IST" duration-ms="5266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="verifyUserGuide()[pri:0, instance:orangeHRM.tests.VerifyActiTime@13bc8645]" started-at="2025-10-31T17:25:54 IST" name="verifyUserGuide" finished-at="2025-10-31T17:26:06 IST" duration-ms="11581" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserGuide -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:orangeHRM.tests.VerifyActiTime@13bc8645]" started-at="2025-10-31T17:26:06 IST" name="tearDown" finished-at="2025-10-31T17:26:06 IST" duration-ms="333" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- orangeHRM.tests.VerifyActiTime -->
+    </test> <!-- Test2 -->
+    <test started-at="2025-10-31T17:25:30 IST" name="Test3" finished-at="2025-10-31T17:26:45 IST" duration-ms="74588">
+      <class name="orangeHRM.tests.VerifyActiTime">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:orangeHRM.tests.VerifyActiTime@48b67364]" started-at="2025-10-31T17:25:30 IST" name="launchApplication" finished-at="2025-10-31T17:25:36 IST" duration-ms="6162" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="verifyBuildNumber()[pri:0, instance:orangeHRM.tests.VerifyActiTime@48b67364]" started-at="2025-10-31T17:25:36 IST" name="verifyBuildNumber" finished-at="2025-10-31T17:25:49 IST" duration-ms="12258" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyBuildNumber -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:orangeHRM.tests.VerifyActiTime@48b67364]" started-at="2025-10-31T17:25:49 IST" name="tearDown" finished-at="2025-10-31T17:25:49 IST" duration-ms="649" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:orangeHRM.tests.VerifyActiTime@48b67364]" started-at="2025-10-31T17:25:49 IST" name="launchApplication" finished-at="2025-10-31T17:25:57 IST" duration-ms="7783" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="verifyUserGuide()[pri:0, instance:orangeHRM.tests.VerifyActiTime@48b67364]" started-at="2025-10-31T17:25:57 IST" name="verifyUserGuide" finished-at="2025-10-31T17:26:11 IST" duration-ms="13748" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyUserGuide -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:orangeHRM.tests.VerifyActiTime@48b67364]" started-at="2025-10-31T17:26:11 IST" name="tearDown" finished-at="2025-10-31T17:26:12 IST" duration-ms="1400" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- orangeHRM.tests.VerifyActiTime -->
+      <class name="orangeHRM.tests.ValidationLinksData">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:orangeHRM.tests.ValidationLinksData@189cbd7c]" started-at="2025-10-31T17:26:12 IST" name="launchApplication" finished-at="2025-10-31T17:26:15 IST" duration-ms="3207" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="verifyAllLinks()[pri:0, instance:orangeHRM.tests.ValidationLinksData@189cbd7c]" started-at="2025-10-31T17:26:15 IST" name="verifyAllLinks" finished-at="2025-10-31T17:26:41 IST" duration-ms="25569" status="FAIL">
+          <exception class="java.lang.Error">
+            <message>
+              <![CDATA[Unresolved compilation problems: 
+Syntax error, insert "enum Identifier" to complete EnumHeader
+Syntax error, insert "EnumBody" to complete EnumDeclaration
+]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[java.lang.Error: Unresolved compilation problems: 
+Syntax error, insert "enum Identifier" to complete EnumHeader
+Syntax error, insert "EnumBody" to complete EnumDeclaration
+
+at orangeHRM.pageobjects.UserListPage.<init>(UserListPage.java:57)
+at orangeHRM.tests.ValidationLinksData.verifyAllLinks(ValidationLinksData.java:71)
+at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
+at org.testng.TestRunner.privateRun(TestRunner.java:741)
+at org.testng.TestRunner.run(TestRunner.java:616)
+at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+at org.testng.SuiteRunner$SuiteWorker.run(SuiteRunner.java:463)
+at org.testng.internal.thread.ThreadUtil.lambda$execute$0(ThreadUtil.java:64)
+at java.base/java.util.concurrent.FutureTask.run(FutureTask.java:317)
+at java.base/java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1144)
+at java.base/java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:642)
+at java.base/java.lang.Thread.run(Thread.java:1583)
+]]>
+            </full-stacktrace>
+          </exception> <!-- java.lang.Error -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyAllLinks -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:orangeHRM.tests.ValidationLinksData@189cbd7c]" started-at="2025-10-31T17:26:41 IST" name="tearDown" finished-at="2025-10-31T17:26:41 IST" duration-ms="88" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:orangeHRM.tests.ValidationLinksData@189cbd7c]" started-at="2025-10-31T17:26:41 IST" name="launchApplication" finished-at="2025-10-31T17:26:43 IST" duration-ms="1484" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="verifyLoginLogout()[pri:0, instance:orangeHRM.tests.ValidationLinksData@189cbd7c]" started-at="2025-10-31T17:26:43 IST" name="verifyLoginLogout" finished-at="2025-10-31T17:26:44 IST" duration-ms="1528" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- verifyLoginLogout -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:orangeHRM.tests.ValidationLinksData@189cbd7c]" started-at="2025-10-31T17:26:44 IST" name="tearDown" finished-at="2025-10-31T17:26:45 IST" duration-ms="306" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- orangeHRM.tests.ValidationLinksData -->
+    </test> <!-- Test3 -->
+  </suite> <!-- Suite -->
+</testng-results>
